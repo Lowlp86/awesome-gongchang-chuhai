@@ -48,6 +48,7 @@
 - [ECHA（欧盟 REACH / SVHC 查询）](https://echa.europa.eu/) — 涉化工、材料、塑料件、纺织的工厂必看，**REACH 不合规整柜被退是真事**。
 - [Trustpilot](https://www.trustpilot.com/) — 海外客户会搜你公司名看口碑，B2B 也越来越看。早点经营，比临时刷有用。
 - [OpenCorporates](https://opencorporates.com/) — 全球公司主体公开数据库，适合查海外客户 / 供应商主体信息，也能提醒你把自己公司的英文主体信息整理规范。
+- [公司记录](https://records.knowyourcustomer.com/zh-hans/) : 覆盖 149 个司法管辖区的公司登记查询，购买时实时取自官方登记机构，可用于核实海外客户或供应商的登记信息，免费搜索、19 美元起。
 
 > **【实用件】工厂官网信任要素自查表**（建站时逐条对照）
 
