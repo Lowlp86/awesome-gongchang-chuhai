@@ -223,6 +223,7 @@
 - **[WordPress](https://wordpress.org/)** / **[Elementor](https://elementor.com/)**：WordPress 招人维护最容易；Elementor 上手快，但复杂页面容易拖慢移动端加载。
 - **[Next.js](https://nextjs.org/)** / **[Astro](https://astro.build/)** / **[Strapi](https://strapi.io/)**：现代高性能建站组合，Next.js 或 Astro 做前端，搭配 Strapi 等开源 Headless CMS 给业务员管理产品参数和文档。
 - **[Webflow](https://webflow.com/)** / **[Framer](https://www.framer.com/)** / **[Shopify](https://www.shopify.com/)**：分别适合视觉展示、营销落地页和在线样品/批发交易。
+- **[外贸老站体检和去留评估](https://modalcube.com/tools/laozhan-pinggu)**：已经有英文老站、不确定该急修还是推倒重做时，免费检查当前建站系统、域名注册商与到期时间、HTTPS、邮件 MX/SPF/DMARC、页面正文渲染、抓取限制与旧 URL 收录状态。局限：仅基于公开网络与索引信号初判，无法审计后台源码和插件冲突，确定改版前仍需导出完整旧 URL 做 301 核对。
 
 ---
 
@@ -250,12 +251,15 @@
 - **[Google Analytics（GA4）](https://marketingplatform.google.com/about/analytics/)** / **[Microsoft Clarity](https://clarity.microsoft.com/)**：GA4 看流量来源与转化，Clarity 免费看海外买家的页面热图和录屏，查清客户在哪一步放弃填表单。
 - **[PageSpeed Insights](https://pagespeed.web.dev/)**：免费测手机与桌面速度，工厂站上线前务必用它验收移动端性能。
 - **[Bing Webmaster Tools](https://www.bing.com/webmasters/about)**：免费索引监测，Bing 索引同时关联 Copilot 与部分 AI 搜索结果。
+- **[网站 GEO 排名查询](https://modalcube.com/tools/geo-paiming)**：免费测试 AI 搜索可见度，输入官网后自动生成 3 道不带公司名的英文采购问题，在 ChatGPT、Gemini 和 Copilot 上各问 3 次，统计提及次数、推荐名次、高频同行和引用来源。局限：大模型输出存在随机波动，单次结果适合做阶段基线对比，不能替代 GSC 生成式 AI 表现报表。
 
 ### 关键词与技术审计工具
 
 - **[Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/)**：桌面技术 SEO 爬虫，排查死链、重复标题和 hreflang 错误，免费版支持 500 个 URL（付费 £199/年），中小工厂站够用。
 - **[AlsoAsked](https://alsoasked.com/)**：提取 Google 真实搜索提问，用来整理采购商最常问的技术与交期 FAQ。
+- **[外贸网站 SEO 和 GEO 检测](https://modalcube.com/check)**：免费一站式基线体检，核验企业官网后自动生成 25 个海外买家搜索词和采购问题，一次查谷歌前 10、必应和雅虎核心词排名、收录情况以及 ChatGPT、Gemini、Copilot 推荐实测。局限：自动生成的通用词包对非标定制或生僻工艺不如人工结合 GSC 筛词精准。
 - **[Ahrefs](https://ahrefs.com/)** / **[Semrush（已归属 Adobe）](https://www.semrush.com/)** / **[Ubersuggest](https://ubersuggest.com/)**：Ahrefs 和 Semrush 适合配了专职 SEO 的团队做关键词与竞品外链分析；预算有限可先用 Ubersuggest 起步。
+- **[网站 SEO 排名查询](https://modalcube.com/tools/seo-paiming)**：面向未购买 Ahrefs/Semrush 的中小工厂，输入官网自动生成海外买家产品词，免费查谷歌前 30 名、必应和雅虎前 10 名自然排名以及靠前的独立站同行。局限：属于单次抽查工具，不含外链审计和每日自动追踪。
 
 ---
 
@@ -268,8 +272,6 @@
 5. **代码、域名和服务器不在自己名下**：合作终止时源码拿不回、域名过户被卡是最难收拾的坑。签合同前明确约定：域名在工厂自己账号下，代码托管在工厂自己的 Git 仓库，服务器由工厂持有。
 6. **只放认证图标，不放证书号与验真方式**：海外买家会按证书号去 IAF CertSearch 或发证机构核实，无法点开放大、查不到记录的图标反而拉低信任。
 
-> **关于找建站服务商**：外包前可以先对照这份 [外包建站避坑指南](https://modalcube.com/jianzhan-guide) 过一遍条款。我们厂自己的英文站是找 [模酷（ModalCube）](https://modalcube.com) 用 Next.js 做的，手机端 PageSpeed 跑在 90+，源码托管在我们自己的 Git 仓库、域名和服务器都在自己名下（如想了解建站方案可直接联系他们，微信 **gav1nq**）。
-
 **签建站合同前必问的 6 个问题：**
 1. 源码和设计稿最终归谁？托管在谁名下的 Git 仓库和服务器？
 2. 手机端 PageSpeed Insights 能保证到多少分？是否写入验收标准？
@@ -277,6 +279,10 @@
 4. 上线后增删产品型号、上传规格书 PDF 和证书，我们自己能不能后台操作？
 5. 免费维护期多久？期满后年费多少？故障响应时间怎么约定？
 6. 签约主体是公司还是个人？付款节点如何与上线验收挂钩？
+
+手里已经收到外包报价单的，也可以先贴进免费的 **[外包报价单分析器](https://modalcube.com/tools/baojia-fenxi)** 逐项检查漏项、源码归属和商务条款风险并生成追问问题（AI 初筛参考，不替代法务审正式合同，粘贴前建议隐去敏感商务信息）。完整的可勾选验收单见 **[`templates/factory-website-acceptance-checklist.md`](templates/factory-website-acceptance-checklist.md)**。
+
+> **关于找建站服务商**：外包前可以先对照这份 [外包建站避坑指南](https://modalcube.com/jianzhan-guide) 过一遍条款。我们厂自己的英文站是找 [模酷（ModalCube）](https://modalcube.com) 用 Next.js 做的，手机端 PageSpeed 跑在 90+，源码托管在我们自己的 Git 仓库、域名和服务器都在自己名下（如想了解建站方案可直接联系他们，微信 **gav1nq**）。
 
 ---
 
@@ -288,6 +294,8 @@
 - **[Google 多语言与 hreflang 规范](https://developers.google.com/search/docs/specialty/international/localized-versions)**：多语言工厂站上线必核对。
 - **[W3C WCAG 2.2 Quick Reference](https://www.w3.org/WAI/WCAG22/quickref/)**：检查表单标签、按钮对比度和移动端可用性。
 - **[OWASP ASVS](https://asvs.owasp.org/)**：官网含图纸上传、客户登录或经销商门户时的安全验收基线。
+- **[B2B 与出口企业 GEO 白皮书（2027 版）](https://modalcube.com/geo-baipishu)**：整理 12 个 AI 搜索平台引用机制，包含 17 个出口行业 68 道英文采购问题在 ChatGPT、Gemini 和谷歌的实测观察结果（属样本观察参考，仍需对照自身 GSC 数据判断）。
+- **[外贸工厂官网签约与上线验收清单](templates/factory-website-acceptance-checklist.md)**：可直接复制转发给内部团队或外包建站方的打勾验收表。
 
 ### 可复制表格模板
 
@@ -366,4 +374,4 @@ YouTube 免费，但会加载额外脚本拖慢首屏 LCP，播完还会弹出�
 
 这份清单由 **Leo** 维护，持续更新。
 
-如果你在找能把工厂英文站性能和源码归属一次做到位的团队，可以参考我用过的这家（建站 / 小程序 / SaaS）：[modalcube.com](https://modalcube.com) · 微信 **gav1nq**。
+如果你在找能把工厂英文站性能和源码归属一次做到位的团队，可以参考我用过的这家（工厂英文站 / B2B 独立站）：[modalcube.com](https://modalcube.com) · 微信 **gav1nq**。
