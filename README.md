@@ -67,6 +67,7 @@
 - **[Intertek](https://www.intertek.com/)** / **[UL Solutions](https://www.ul.com/)**：北美市场核心电气与产品安全认证机构（ETL / UL 标志，均为私营认证机构）。查 UL 证书可用 [UL Product iQ](https://productiq.ulprospector.com/en/search)。
 - **[Trustpilot](https://www.trustpilot.com/)** / **[OpenCorporates](https://opencorporates.com/)**：分别用于海外品牌口碑沉淀与全球企业主体查询。
 - **[FactoryBase](https://factorybase.ai/)**：面向海外买家的中国供应商尽调档案库，由平台基于公开数据自动整理（支持买家免费查阅和 MCP 接入）；工厂官方认证审核为付费服务。
+- **[CBAM Calculator](https://customs-invoice.com/mcp/help)**：在 Claude 等支持 MCP 的 AI 助手里，按 CN 编码、原产国、吨数和进口日期估算欧盟进口商要承担的 CBAM 费用，并比较不同原产国和生产路线，结果附来源与日期；免费，无需注册，只读。局限：只算 CBAM，不含关税、反倾销税、增值税和运费；没有经核验的排放数据时使用欧盟默认值；结果仅供参考，不能代替经授权的 CBAM 申报人；说明页为英文。
 
 ### 2026–2027 制造业出口关键法规与关税节点（核验日 2026-12-21）
 
