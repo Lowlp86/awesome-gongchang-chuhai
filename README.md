@@ -67,6 +67,7 @@
 - **[Intertek](https://www.intertek.com/)** / **[UL Solutions](https://www.ul.com/)**：北美市场核心电气与产品安全认证机构（ETL / UL 标志，均为私营认证机构）。查 UL 证书可用 [UL Product iQ](https://productiq.ulprospector.com/en/search)。
 - **[Trustpilot](https://www.trustpilot.com/)** / **[OpenCorporates](https://opencorporates.com/)**：分别用于海外品牌口碑沉淀与全球企业主体查询。
 - **[FactoryBase](https://factorybase.ai/)**：面向海外买家的中国供应商尽调档案库，由平台基于公开数据自动整理（支持买家免费查阅和 MCP 接入）；工厂官方认证审核为付费服务。
+- **[eu-compliance-gates](https://github.com/rosybloom-studio/eu-compliance-gates)**：免费 MIT 开源的 Python 命令行自检工具（Python 3.9+、零依赖、起步价 0 元），逐条核对欧盟机械法规 (EU) 2023/1230 符合性声明（DoC）所引协调标准能否给予符合性推定（依据 Decision (EU) 2026/2813 的 793 条清单，其中 553 条带限制），并按欧盟 50 吨 / 英国 5 万英镑门槛判断 CBAM 进口记录；局限：只做文件自检，不替代公告机构评估、CBAM 核查或法律意见，适合有欧盟机械或钢铁/铝制品出口、会用命令行的中小工厂和外贸团队。
 
 ### 2026–2027 制造业出口关键法规与关税节点（核验日 2026-12-21）
 
