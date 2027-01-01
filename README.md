@@ -120,6 +120,8 @@
 - **[YITH Request a Quote for WooCommerce](https://yithemes.com/themes/plugins/yith-woocommerce-request-a-quote/)**：有免费版可起步，高级版首年 $79.99（续费 $89.99/年）。隐藏价格加购物车一键变成产品目录，支持规格变体和 PDF 报价单。**局限：默认表单没有原生文件上传**，接收图纸需另购 YITH Uploads 插件或桥接第三方表单。
 - **[B2BKing](https://kingsplugins.com/woocommerce-wholesale/b2bking/pricing/)**：WooCommerce 批发与 B2B 全套插件，Startup 首年 $199/年（续费原价 $299.50），Pro 首年 $299/年。适合既要询价车、又要给老客户做分级阶梯价和批发下单表的工厂；纯询盘站用它偏重。
 
+- **[LUMORDIA 工业询报价验收清单](https://www.lumordia.com/zh/industries/#acceptance-tests)**：免费提供六组模拟试题和分开的 CSV 对照表，适合出口工厂比选询盘系统时检查图纸换版、单位换算和整箱采购等边界情况；不能替代本厂真实订单联调。
+
 ### 单表单、防垃圾、客服与 CRM
 
 - **[WPForms](https://wpforms.com/)** / **[Contact Form 7](https://contactform7.com/)** / **[Gravity Forms](https://www.gravityforms.com/)**：WordPress 常用表单。WPForms 拖拽省心；CF7 免费但需手动配反垃圾；Gravity Forms 纯付费，但在非 WooCommerce 站上做多步骤询盘与图纸上传最顺手。
